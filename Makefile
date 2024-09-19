@@ -8,6 +8,9 @@ setup:
 	ln -sf ~/.vim/src/vimrc ~/.vimrc;
 	@echo "${YELLOW}>> Linking init.vim${NC}";
 	ln -sf ~/.vim/src/vimrc ~/.vim/init.vim;
+	mkdir -p ~/.config/nvim
+	ln -sf ~/.vim/init.vim ~/.config/nvim/;
+	ln -sf ~/.vim/autoload ~/.config/nvim/;
 	@echo "${YELLOW}>> Creating backup directories${NC}";
 	mkdir ~/.vim/swap
 	mkdir ~/.vim/undo
