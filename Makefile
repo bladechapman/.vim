@@ -13,7 +13,7 @@ setup:
 	mkdir ~/.vim/undo
 	mkdir ~/.vim/backup
 	@echo "${YELLOW}>> Installing plugins${NC}";
-	vim +PlugInstall +qall
+	nvim +PlugInstall +qall
 	@echo "${YELLOW}>> Installing ripgrep via brew (assumes macOS)${NC}";
 	brew install ripgrep
 	@echo "${YELLOW}>> Configuring fzf to use ripgrep (assumes zsh)${NC}";
