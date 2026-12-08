@@ -19,6 +19,8 @@ setup:
 	nvim +PlugInstall +qall
 	@echo "${YELLOW}>> Installing ripgrep via brew (assumes macOS)${NC}";
 	brew install ripgrep
+	@echo "${YELLOW}>> Installing ag via brew (assumes macOS)${NC}";
+	brew install the_silver_searcher
 	@echo "${YELLOW}>> Configuring fzf to use ripgrep (assumes zsh)${NC}";
 	touch ~/.zshrc
 	# echo "\n# Configure fzf to use ripgrep by default" >> ~/.zshrc
